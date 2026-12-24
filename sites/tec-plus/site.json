@@ -1,0 +1,10 @@
+{
+ "title": "Tec plus | Gadgets and accessories",
+ "description": "Shop audio, charging, power banks, lighting and everyday gadgets at Tec plus.",
+ "color": "#16275c",
+ "accent": "#d2350e",
+ "preload": [
+  "archivo.woff2",
+  "figtree.woff2"
+ ]
+}

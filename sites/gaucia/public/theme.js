@@ -1,0 +1,36 @@
+/* Gaucia Electronics look: header, footer, cards and home page. */
+window.THEME = H => {
+const { S, CATS, ALL, goods, combos, flash, banners, esc, safeUrl, money, ic, img, tint, href, pct, head, page, navOn, socials, cat, byId } = H;
+const $ = (q, r = document) => r.querySelector(q), $$ = (q, r = document) => [...r.querySelectorAll(q)];
+// The mark is a G drawn as a control knob: a ring with its pointer.
+const mark = (ring = '#fff', dot = '#ff7d2e') => `<svg viewBox="0 0 48 48" aria-hidden="true"><path fill="none" stroke="${ring}" stroke-width="8" stroke-linecap="round" d="M37.8 12.7A18 18 0 1 0 42 24"/><path stroke="${dot}" stroke-width="8" stroke-linecap="round" d="M27 24h15"/></svg>`;
+const logo = () => `<a class="logo" href="/" aria-label="${esc(S.name)} home">${mark()}<span>Gaucia<small>Electronics</small></span></a>`;
+const cur = c => c ? 'aria-current="page"' : '';
+const card = p => `<article class="card ${p.stock ? '' : 'out'}"><div class="pic" style="background:${esc(tint(p))}">${img(p)}</div>${pct(p) ? `<span class="off">Save ${money(p.was - p.price)}</span>` : ''}
+  <button class="fav" data-fav="${esc(p.id)}" aria-pressed="${H.saved(p.id)}" aria-label="Save ${esc(p.name)}">${ic('heart')}</button>
+  <div class="cb"><span class="k">${esc(cat(p.category)?.name || 'Combo')}</span><h3><a href="${href(p)}">${esc(p.name)}</a></h3><div class="pr"><b>${money(p.price)}</b>${pct(p) ? `<s>${money(p.was)}</s>` : ''}</div>
+  ${p.stock ? `<button class="add" data-add="${esc(p.id)}" aria-label="${p.options.length ? 'Choose options for' : 'Add'} ${esc(p.name)}${p.options.length ? '' : ' to cart'}">${p.options.length ? 'Choose' : 'Add to cart'}</button>` : '<span class="so">Sold out</span>'}</div></article>`;
+return {
+  card, tint: '#dff0ee', mark: () => mark('#0b6b66'),
+  header: () => `${ALL.some(p => p.sample) ? '<div class="sample">Preview shop with sample products and prices</div>' : ''}
+<div class="bar1"><div class="wrap"><button class="menu-b ic" data-open="menu" aria-label="Open menu">${ic('menu')}</button>${logo()}
+<div class="lk"><a class="hide" href="/track">${ic('truck')}<span>Track order</span></a><a href="/saved" aria-label="Saved items">${ic('heart')}<span>Saved</span><span class="n n-saved"></span></a><button data-open="cart" aria-label="Open cart">${ic('cart')}<span>Cart</span><span class="n n-cart"></span></button></div>
+<form class="search" action="/shop" role="search"><label class="sr" for="q">Search products</label><input id="q" name="q" type="search" placeholder="What are you looking for?" value="${esc(H.q)}"><button aria-label="Search">${ic('search')}</button></form></div></div>
+<nav class="sub" aria-label="Categories"><ul class="wrap"><li><a href="/flash-sale" ${cur(page === 'flash')}>Flash sale</a></li><li><a href="/combos" ${cur(page === 'combos')}>Combos</a></li>${CATS.map(c => `<li><a href="/shop?cat=${esc(c.id)}" ${cur(navOn === c.id)}>${esc(c.name)}</a></li>`).join('')}</ul></nav>`,
+  footer: () => `<div class="wrap"><div class="cols"><div>${logo()}<p>${esc(S.tagline)}</p>${S.phone ? `<p><a href="tel:${esc(S.phone)}">${esc(S.phone)}</a></p>` : ''}${S.email ? `<p><a href="mailto:${esc(S.email)}">${esc(S.email)}</a></p>` : ''}${S.address ? `<p>${esc(S.address)}</p>` : ''}</div>
+<div><h2>Shopping</h2><ul><li><a href="/shop">All products</a></li><li><a href="/flash-sale">Flash sale</a></li><li><a href="/combos">Combos</a></li><li><a href="/track">Track order</a></li><li><a href="/delivery">Delivery</a></li><li><a href="/returns">Returns</a></li></ul></div>
+<div><h2>Company</h2><ul><li><a href="/about">About</a></li><li><a href="/contact">Contact</a></li><li><a href="/privacy">Privacy</a></li><li><a href="/terms">Terms</a></li>${socials.map(k => `<li><a href="${safeUrl(S[k])}" rel="noopener">${k[0].toUpperCase() + k.slice(1)}</a></li>`).join('')}</ul></div></div><p class="end">© ${new Date().getFullYear()} ${esc(S.name)}</p><div class="big-n" aria-hidden="true">Gaucia</div></div>`,
+  home() {
+    const picks = goods.filter(p => p.featured).sort((a, b) => a.featured - b.featured).slice(0, 10), shelves = CATS.map(c => [c, goods.filter(p => p.category === c.id)]).filter(([, l]) => l.length >= 2).slice(0, 4), deals = flash.slice(0, 4);
+    return `<section class="stage" aria-label="Highlights"><div class="wrap"><nav class="aisles" aria-label="Categories"><a class="s" href="/flash-sale">Flash sale${ic('right')}</a><a class="s" href="/combos">Combos${ic('right')}</a>${CATS.slice(0, 8).map(c => `<a href="/shop?cat=${esc(c.id)}">${esc(c.name)}${ic('right')}</a>`).join('')}</nav>
+      <div class="slides">${banners.map((b, i) => `<div class="slide ${i ? '' : 'on'}" style="--disc:${esc(b.bg)}" ${i ? 'inert' : ''}><div class="t"><h${i ? 2 : 1}>${esc(b.title)}</h${i ? 2 : 1}><p>${esc(b.text)}</p><a class="btn hot" href="${safeUrl(b.link)}">${esc(b.button)}</a></div>${b.image ? `<img src="${safeUrl(b.image)}" alt="" width="1500" height="1000" ${i ? 'loading="lazy"' : 'fetchpriority="high"'}>` : ''}</div>`).join('')}
+      ${banners.length > 1 ? `<div class="dots">${banners.map((b, i) => `<button data-dot="${i}" aria-pressed="${!i}" aria-label="Show highlight ${i + 1}"></button>`).join('')}</div>` : ''}</div></div></section>
+      <section class="facts" aria-label="How we work"><ul class="wrap"><li>${ic('cash')}<div>Pay when it arrives<span>Cash on delivery</span></div></li><li>${ic('phone')}<div>We call you first<span>Every order is confirmed by phone</span></div></li><li>${ic('truck')}<div>${money(S.deliveryInside)} inside Dhaka<span>${money(S.deliveryOutside)} everywhere else</span></div></li></ul></section>
+      ${picks.length ? `<section class="sec wrap">${head('Popular right now', '', '/shop', 'See all')}<div class="grid">${picks.map(card).join('')}</div></section>` : ''}
+      ${deals.length ? `<section class="sec deal"><div class="wrap"><div><h2>Flash sale</h2><p>Lower prices on a few good things, while they last.</p><a class="btn" href="/flash-sale">See the flash sale</a></div><div class="grid">${deals.map(card).join('')}</div></div></section>` : ''}
+      ${shelves.map(([c, l]) => `<section class="sec wrap">${head(esc(c.name))}<div class="shelf" style="--n:${Math.min(4, l.length)}"><div class="side"><p>${l.length} products</p><a class="btn alt" href="/shop?cat=${esc(c.id)}">View all</a>${c.image ? `<img src="${safeUrl(c.image)}" alt="" loading="lazy" style="background:${esc(c.tint)}">` : ''}</div><div class="grid">${l.slice(0, 4).map(card).join('')}</div></div></section>`).join('')}
+      ${combos.length ? `<section class="sec wrap">${head('Bought as a set', 'Cheaper together than one by one.', '/combos', 'All combos')}<div class="pairs">${combos.slice(0, 4).map(p => `<a class="pair" href="${href(p)}"><div><h3>${esc(p.name)}</h3><ul>${p.items.map(i => `<li>${esc(byId(i)?.name)}</li>`).join('')}</ul><b>${money(p.price)}${pct(p) ? `<s>${money(p.was)}</s>` : ''}</b></div>${img(p)}</a>`).join('')}</div></section>` : ''}`;
+  },
+  wire() { $$('[data-dot]').forEach(b => b.onclick = () => { const n = +b.dataset.dot; $$('.slide').forEach((s, i) => { s.classList.toggle('on', i === n); s.inert = i !== n; }); $$('[data-dot]').forEach((d, i) => d.setAttribute('aria-pressed', i === n)); }); }
+};
+};

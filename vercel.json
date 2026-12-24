@@ -1,0 +1,12 @@
+{
+  "framework": null,
+  "buildCommand": "node scripts/build.mjs",
+  "outputDirectory": "public",
+  "regions": ["sin1"],
+  "functions": { "api/index.mjs": { "includeFiles": "{server,shared,sites}/**", "maxDuration": 15 } },
+  "rewrites": [{ "source": "/(.*)", "destination": "/api/index" }],
+  "headers": [
+    { "source": "/(.*)\\.(woff2|css|js)", "headers": [{ "key": "cache-control", "value": "public, max-age=31536000, immutable" }] },
+    { "source": "/(.*)\\.(webp|png|svg)", "headers": [{ "key": "cache-control", "value": "public, max-age=86400" }] }
+  ]
+}

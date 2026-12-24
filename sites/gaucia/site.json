@@ -1,0 +1,10 @@
+{
+ "title": "Gaucia Electronics | Home and personal electronics",
+ "description": "Kitchen appliances, lights, fans, speakers, chargers and Wi-Fi gear from Gaucia Electronics. Cash on delivery.",
+ "color": "#063f3e",
+ "accent": "#0b6b66",
+ "preload": [
+  "outfit.woff2",
+  "instrument.woff2"
+ ]
+}

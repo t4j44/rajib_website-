@@ -1,0 +1,559 @@
+{
+ "settings": {
+  "name": "Gaucia Electronics",
+  "tagline": "Everyday electronics for real homes.",
+  "whatsapp": "",
+  "phone": "",
+  "email": "",
+  "address": "",
+  "facebook": "",
+  "instagram": "",
+  "youtube": "",
+  "currency": "৳",
+  "deliveryInside": 70,
+  "deliveryOutside": 130,
+  "freeDeliveryOver": 0,
+  "flashEnds": "",
+  "pages": {
+   "about": "Gaucia Electronics is an online shop for home and personal electronics.\n\nWe choose things that are easy to use, easy to charge and sized for real homes.\n\n## How buying works\n\n- Add what you like to your cart.\n- Tell us where to deliver it.\n- We call to confirm, then you pay in cash when it arrives.",
+   "delivery": "We call to confirm every order before sending it, and tell you the expected delivery day then.\n\n## When your parcel arrives\n\nCheck that the parcel is sealed and matches your order before you pay. If something looks wrong, message us with a photo.",
+   "returns": "If an item arrives damaged, faulty or different from what you ordered, contact us with your order number and a photo.\n\n## What to keep\n\nPlease keep the box, accessories and any papers that came with it until the problem is sorted out.\n\nWe will tell you how to send it back and whether you will get a replacement or a refund.",
+   "privacy": "When you order, we store your name, mobile number, address and what you bought. We use them to deliver your order and help you with it later.\n\nWhen you send a message from the contact page, we store your name, number and message so we can reply.\n\n## Who sees it\n\nOur staff, and the delivery company that brings your parcel. We do not sell your details.\n\n## On your device\n\nYour cart, saved items and delivery details are also kept in your own browser so you do not have to type them again. Clearing this site's data removes them.\n\n## Your choices\n\nContact us to see, correct or delete the details we hold about you.",
+   "terms": "Placing an order is a request to buy. It is accepted once we confirm it with you by phone or message.\n\n## Prices and stock\n\nIf there is a mistake in a price or an item has run out, we will tell you before anything is sent. You can cancel at that point.\n\n## Payment\n\nYou pay in cash when your order is delivered."
+  }
+ },
+ "banners": [
+  {
+   "title": "Electronics for every room",
+   "text": "Kitchen, cooling, sound and light, delivered to your door.",
+   "button": "Browse the shop",
+   "link": "/shop",
+   "image": "/img/hero-home.webp",
+   "bg": "#0d6b66"
+  },
+  {
+   "title": "Power cut? Carry on.",
+   "text": "Lanterns, torches and power banks to keep at home.",
+   "button": "See lights",
+   "link": "/shop?cat=lights",
+   "image": "/img/hero-lights.webp",
+   "bg": "#1c4f73"
+  },
+  {
+   "title": "Sound that fills the room",
+   "text": "Speakers, headphones and earbuds.",
+   "button": "See sound",
+   "link": "/shop?cat=sound",
+   "image": "/img/hero-sound.webp",
+   "bg": "#a8480f"
+  }
+ ],
+ "categories": [
+  {
+   "id": "kitchen",
+   "name": "Kitchen",
+   "image": "/img/products/cooker.webp",
+   "tint": "#dff0ee"
+  },
+  {
+   "id": "sound",
+   "name": "Sound",
+   "image": "/img/products/speaker.webp",
+   "tint": "#ffe7d6"
+  },
+  {
+   "id": "lights",
+   "name": "Lights",
+   "image": "/img/products/bulb.webp",
+   "tint": "#d5e9e6"
+  },
+  {
+   "id": "cooling",
+   "name": "Cooling",
+   "image": "/img/products/fan.webp",
+   "tint": "#ffefcf"
+  },
+  {
+   "id": "power-network",
+   "name": "Plugs and Wi-Fi",
+   "image": "/img/products/router.webp",
+   "tint": "#e6eceb"
+  },
+  {
+   "id": "phone",
+   "name": "Phone and wearables",
+   "image": "/img/products/watch.webp",
+   "tint": "#dff0ee"
+  }
+ ],
+ "products": [
+  {
+   "id": "electric-kettle",
+   "name": "Steel electric kettle, 1.8 L",
+   "category": "kitchen",
+   "price": 1450,
+   "was": 1690,
+   "images": [
+    "/img/products/kettle.webp"
+   ],
+   "text": "Boils water for tea in minutes, with a cool-touch handle and a level window.",
+   "features": [
+    "Stainless steel body",
+    "Cool-touch handle",
+    "Water level window"
+   ],
+   "specs": {
+    "Capacity": "1.8 L",
+    "Body": "Stainless steel"
+   },
+   "options": [],
+   "featured": 1,
+   "isNew": true,
+   "flash": null,
+   "items": []
+  },
+  {
+   "id": "rice-cooker",
+   "name": "Rice cooker, 2.8 L",
+   "category": "kitchen",
+   "price": 2890,
+   "was": 3290,
+   "images": [
+    "/img/products/cooker.webp"
+   ],
+   "text": "One switch for cooking, then it keeps the rice warm.",
+   "features": [
+    "One-switch cooking",
+    "Keep-warm mode",
+    "Non-stick pot"
+   ],
+   "specs": {
+    "Capacity": "2.8 L"
+   },
+   "options": [],
+   "featured": 2,
+   "isNew": false,
+   "flash": null,
+   "items": []
+  },
+  {
+   "id": "wifi-router",
+   "name": "Four-antenna Wi-Fi router",
+   "category": "power-network",
+   "price": 2190,
+   "was": 2490,
+   "images": [
+    "/img/products/router.webp"
+   ],
+   "text": "Steady Wi-Fi for a flat, with four antennas and front status lights.",
+   "features": [
+    "Four antennas",
+    "Front status lights"
+   ],
+   "specs": {
+    "Power": "Adapter included"
+   },
+   "options": [],
+   "featured": 3,
+   "isNew": true,
+   "flash": null,
+   "items": []
+  },
+  {
+   "id": "multiplug",
+   "name": "Three-socket multiplug with USB-C",
+   "category": "power-network",
+   "price": 890,
+   "was": 1090,
+   "images": [
+    "/img/products/multiplug.webp"
+   ],
+   "text": "Three universal sockets and two USB-C ports on one switch.",
+   "features": [
+    "Three universal sockets",
+    "Two USB-C ports",
+    "Master switch"
+   ],
+   "specs": {
+    "Cable": "2 m"
+   },
+   "options": [],
+   "featured": 4,
+   "isNew": false,
+   "flash": 790,
+   "items": []
+  },
+  {
+   "id": "tabletop-speaker",
+   "name": "Tabletop Bluetooth speaker",
+   "category": "sound",
+   "price": 2590,
+   "was": 2990,
+   "images": [
+    "/img/products/speaker.webp"
+   ],
+   "text": "A room speaker with a carry handle and proper dials.",
+   "features": [
+    "Two front drivers",
+    "Volume and tone dials",
+    "Carry handle"
+   ],
+   "specs": {
+    "Connection": "Bluetooth",
+    "Charging": "USB-C"
+   },
+   "options": [],
+   "featured": 5,
+   "isNew": false,
+   "flash": null,
+   "items": []
+  },
+  {
+   "id": "over-ear-headphones",
+   "name": "Over-ear wireless headphones",
+   "category": "sound",
+   "price": 3190,
+   "was": 3690,
+   "images": [
+    "/img/products/headphones.webp"
+   ],
+   "text": "Soft cushions and an adjustable steel band for long calls and films.",
+   "features": [
+    "Cushioned ear cups",
+    "Adjustable band",
+    "Built-in microphone"
+   ],
+   "specs": {
+    "Connection": "Bluetooth"
+   },
+   "options": [
+    "Teal",
+    "Black"
+   ],
+   "featured": 6,
+   "isNew": false,
+   "flash": null,
+   "items": []
+  },
+  {
+   "id": "earbuds",
+   "name": "Wireless earbuds",
+   "category": "sound",
+   "price": 1490,
+   "was": 1790,
+   "images": [
+    "/img/products/earbuds.webp"
+   ],
+   "text": "Light earbuds in a case that fits a shirt pocket.",
+   "features": [
+    "Pocket charging case",
+    "Soft tips",
+    "Touch controls"
+   ],
+   "specs": {
+    "Connection": "Bluetooth"
+   },
+   "options": [],
+   "featured": 0,
+   "isNew": true,
+   "flash": 1290,
+   "items": []
+  },
+  {
+   "id": "led-bulb",
+   "name": "Warm LED bulb",
+   "category": "lights",
+   "price": 220,
+   "was": 280,
+   "images": [
+    "/img/products/bulb.webp"
+   ],
+   "text": "A soft, warm light for bedrooms and sitting rooms.",
+   "features": [
+    "Warm white light",
+    "Screw cap"
+   ],
+   "specs": {
+    "Base": "E27"
+   },
+   "options": [],
+   "featured": 7,
+   "isNew": false,
+   "flash": null,
+   "items": []
+  },
+  {
+   "id": "rechargeable-lantern",
+   "name": "Rechargeable lantern",
+   "category": "lights",
+   "price": 1290,
+   "was": 1490,
+   "images": [
+    "/img/products/lantern.webp"
+   ],
+   "text": "Lights the whole room when the power goes.",
+   "features": [
+    "Warm light",
+    "Metal carry loop"
+   ],
+   "specs": {
+    "Power": "Rechargeable"
+   },
+   "options": [],
+   "featured": 8,
+   "isNew": true,
+   "flash": 1090,
+   "items": []
+  },
+  {
+   "id": "flashlight",
+   "name": "Rechargeable flashlight",
+   "category": "lights",
+   "price": 850,
+   "was": 990,
+   "images": [
+    "/img/products/flashlight.webp"
+   ],
+   "text": "A strong torch with a ribbed grip and thumb switch.",
+   "features": [
+    "Ribbed grip",
+    "Wide lens"
+   ],
+   "specs": {
+    "Power": "Rechargeable"
+   },
+   "options": [],
+   "featured": 0,
+   "isNew": false,
+   "flash": null,
+   "items": []
+  },
+  {
+   "id": "desk-fan",
+   "name": "Rechargeable desk fan",
+   "category": "cooling",
+   "price": 990,
+   "was": 1190,
+   "images": [
+    "/img/products/fan.webp"
+   ],
+   "text": "Stands on a desk or lifts off to carry around the house.",
+   "features": [
+    "Removable base",
+    "Five blades",
+    "One-button control"
+   ],
+   "specs": {
+    "Charging": "USB-C"
+   },
+   "options": [],
+   "featured": 9,
+   "isNew": false,
+   "flash": 850,
+   "items": []
+  },
+  {
+   "id": "wall-charger",
+   "name": "Dual USB-C wall charger",
+   "category": "phone",
+   "price": 950,
+   "was": 1150,
+   "images": [
+    "/img/products/charger.webp"
+   ],
+   "text": "Charge two devices from one three-pin plug.",
+   "features": [
+    "Two USB-C ports"
+   ],
+   "specs": {
+    "Plug": "Three-pin"
+   },
+   "options": [],
+   "featured": 10,
+   "isNew": false,
+   "flash": null,
+   "items": []
+  },
+  {
+   "id": "power-bank",
+   "name": "10,000 mAh power bank",
+   "category": "phone",
+   "price": 1650,
+   "was": 1950,
+   "images": [
+    "/img/products/powerbank.webp"
+   ],
+   "text": "Shows the charge left as a number, so you are never guessing.",
+   "features": [
+    "Battery percentage display",
+    "Two USB-C ports"
+   ],
+   "specs": {
+    "Capacity": "10,000 mAh"
+   },
+   "options": [],
+   "featured": 0,
+   "isNew": true,
+   "flash": null,
+   "items": []
+  },
+  {
+   "id": "charging-stand",
+   "name": "Wireless charging stand",
+   "category": "phone",
+   "price": 1490,
+   "was": 1790,
+   "images": [
+    "/img/products/pad.webp"
+   ],
+   "text": "Keeps your phone upright while it charges.",
+   "features": [
+    "Upright angle",
+    "Weighted base"
+   ],
+   "specs": {
+    "Input": "USB-C"
+   },
+   "options": [],
+   "featured": 0,
+   "isNew": false,
+   "flash": null,
+   "items": []
+  },
+  {
+   "id": "smart-watch",
+   "name": "Smart watch",
+   "category": "phone",
+   "price": 2890,
+   "was": 3390,
+   "images": [
+    "/img/products/watch.webp"
+   ],
+   "text": "A bright square screen and a soft ribbed band.",
+   "features": [
+    "Activity rings",
+    "Touch screen"
+   ],
+   "specs": {
+    "Band": "Silicone"
+   },
+   "options": [
+    "Orange",
+    "Black"
+   ],
+   "featured": 0,
+   "isNew": true,
+   "flash": null,
+   "items": []
+  },
+  {
+   "id": "wireless-mic",
+   "name": "Dual wireless microphone",
+   "category": "phone",
+   "price": 2590,
+   "was": 2890,
+   "images": [
+    "/img/products/mic.webp"
+   ],
+   "text": "Two clip-on microphones and a receiver in a charging case.",
+   "features": [
+    "Two transmitters",
+    "Charging case"
+   ],
+   "specs": {
+    "Receiver": "USB-C"
+   },
+   "options": [],
+   "featured": 0,
+   "isNew": false,
+   "flash": null,
+   "items": []
+  },
+  {
+   "id": "kitchen-set",
+   "name": "New kitchen set",
+   "category": "",
+   "price": 3990,
+   "was": 4340,
+   "images": [
+    "/img/products/combo-kitchen.webp"
+   ],
+   "text": "The two things every new kitchen needs first.",
+   "features": [],
+   "specs": {},
+   "options": [],
+   "featured": 0,
+   "isNew": false,
+   "flash": null,
+   "items": [
+    "electric-kettle",
+    "rice-cooker"
+   ]
+  },
+  {
+   "id": "power-cut-set",
+   "name": "Power cut set",
+   "category": "",
+   "price": 3390,
+   "was": 3790,
+   "images": [
+    "/img/products/combo-loadshedding.webp"
+   ],
+   "text": "Light and phone charge for when the electricity goes.",
+   "features": [],
+   "specs": {},
+   "options": [],
+   "featured": 0,
+   "isNew": false,
+   "flash": null,
+   "items": [
+    "rechargeable-lantern",
+    "power-bank",
+    "flashlight"
+   ]
+  },
+  {
+   "id": "desk-set",
+   "name": "Work desk set",
+   "category": "",
+   "price": 2990,
+   "was": 3370,
+   "images": [
+    "/img/products/combo-desk.webp"
+   ],
+   "text": "Charge, plug in and stay cool at your desk.",
+   "features": [],
+   "specs": {},
+   "options": [],
+   "featured": 0,
+   "isNew": false,
+   "flash": null,
+   "items": [
+    "charging-stand",
+    "multiplug",
+    "desk-fan"
+   ]
+  },
+  {
+   "id": "listening-set",
+   "name": "Listening set",
+   "category": "",
+   "price": 4290,
+   "was": 4680,
+   "images": [
+    "/img/products/combo-audio.webp"
+   ],
+   "text": "Headphones for home and earbuds for the road.",
+   "features": [],
+   "specs": {},
+   "options": [],
+   "featured": 0,
+   "isNew": false,
+   "flash": null,
+   "items": [
+    "over-ear-headphones",
+    "earbuds"
+   ]
+  }
+ ]
+}

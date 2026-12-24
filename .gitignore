@@ -1,4 +1,8 @@
 node_modules/
+.local/
+.env
+public/
+!sites/*/public/
 *.tmp
 .DS_Store
 Thumbs.db
